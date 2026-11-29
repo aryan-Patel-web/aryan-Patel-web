@@ -22,76 +22,74 @@
 
 ---
 
-
 <p align="center">
   <a href="https://drive.google.com/file/d/1ocWpj72HOww0lYxlxYlHen-PoJRlTQ_r/view?usp=sharing" target="_blank">
-    <img src="https://img.shields.io/badge/RESUME-Aryan_Patel-10B981?style=for-the-badge&logo=googledrive&logoColor=white"/>
+    <img src="https://img.shields.io/badge/RESUME-Aryan_Patel-FF2D2D?style=for-the-badge&logo=googledrive&logoColor=white"/>
   </a>&nbsp;&nbsp;
   <a href="https://portfolio-aryan-pateldev.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Aryan_Patel-6C63FF?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-Aryan_Patel-FF2D2D?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
+
+<!-- ============================================================ -->
+<!--  REDESIGNED BELOW — dark red theme, same format / sections   -->
+<!--  Top above is unchanged, as you asked.                       -->
+<!-- ============================================================ -->
 
 ## 🚀 At a Glance
 
 <table align="center" width="100%">
 <tr>
 <td align="center"><b>🥇 ₹75,000</b><br/><sub>1st Prize · QNu Labs SparQ 2026</sub></td>
-<td align="center"><b>1,950+</b><br/><sub>GitHub Commits</sub></td>
+<td align="center"><b>2,500+</b><br/><sub>GitHub Commits · 2 yrs</sub></td>
 <td align="center"><b>🏆 Top 1%</b><br/><sub>Amazon ML · 183K+ participants</sub></td>
-<td align="center"><b>70K+</b><br/><sub>Organic YouTube Views</sub></td>
-<td align="center"><b>600+</b><br/><sub>Shorts Auto-Published</sub></td>
-<td align="center"><b>1 Paying</b><br/><sub>Customer (Maldives) · ₹299</sub></td>
-<td align="center"><b>4</b><br/><sub>Production Systems Live</sub></td>
+<td align="center"><b>50+</b><br/><sub>VelocityFly Signups</sub></td>
+<td align="center"><b>10</b><br/><sub>VelocityFly Active Users</sub></td>
+<td align="center"><b>₹2,000</b><br/><sub>VelocityFly Revenue</sub></td>
+<td align="center"><b>4</b><br/><sub>Platforms Live</sub></td>
 </tr>
 </table>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=aryan-Patel-web&theme=vue&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=aryan-patel-web&show_icons=true&theme=vue&hide_border=true&locale=en" alt="GitHub Stats" width="49%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=aryan-Patel-web&show_icons=true&theme=vue&hide_border=true&locale=en" alt="GitHub Stats" width="49%"/>
 </p>
 
 ---
 
 ```python
 aryan_patel = {
-  "🎭  roles"        : ["MLOps Engineer", "AI/ML Developer", "GenAI Engineer", "Full-Stack Dev", "Solo Founder"],
-  "🥇  highlight"    : "1st Prize ₹75,000 @ QNu Labs SparQ Internship 2026  -  Rank #1 among all interns · project selected for production",
-  "🚀  startup"      : "VelocityFly AI  -  70K+ views · 600+ auto-published posts · 140+ affiliate clicks · 1 paying customer (Maldives) · 0 paid ads",
+  "🎭  roles"        : ["AI Engineer & Founder, VelocityFly AI", "AI and Full-Stack Engineer", "MLOps Engineer", "AI/ML Developer", "GenAI Engineer"],
+  "🥇  highlight"    : "1st Prize ₹75,000 @ QNu Labs SparQ Internship 2026 - Rank #1 among all interns · project selected for production",
+  "🚀  startup"      : "VelocityFly AI - 1 year and 2 months · 50+ signups · 10 active users · ₹2,000 revenue · 6 startup programmes · 70K+ organic views · 600+ auto-published posts · 140+ affiliate clicks · 0 paid ads",
   "🔥  building"     : ["EKS + K8s deployments", "Prometheus + Grafana stacks", "Advanced RAG & Multi-Agent AI"],
-  "⚙️  mlops_stack"  : ["DVC", "MLflow", "DagsHub", "Docker", "Kubernetes", "EKS", "ECR", "GitHub Actions"],
-  "🧠  ai_stack"     : ["Scikit-learn", "TensorFlow", "LangChain", "ChromaDB", "Groq", "CrewAI", "LangGraph"],
+  "⚙️  mlops_stack"  : ["DVC", "MLflow", "DagsHub", "Kubernetes", "EKS", "ECR", "GitHub Actions"],
+  "🧠  ai_stack"     : ["Scikit-learn", "LangChain", "LangGraph", "ChromaDB", "Groq", "CrewAI", "QLoRA", "Hugging Face"],
   "☁️  cloud"        : ["AWS S3", "EC2", "ECR", "EKS", "IAM", "CloudFormation", "LoadBalancer"],
   "📡  monitoring"   : ["Prometheus", "Grafana", "Flask Metrics", "Custom Dashboards", "EC2 Observability"],
-  "🏆  achievements" : ["1st Prize ₹75K QNu Labs SparQ 2026", "Top 1% Amazon ML Challenge (183K+)", "Bajaj HackRx Rank 88", "Nextwave GenAI Team Lead"],
-  "⚡  fun_fact"     : "I break things fast so I can build them better  -  every failed experiment becomes a repo 😉"
+  "🏆  achievements" : ["1st Prize ₹75K QNu Labs SparQ 2026", "Top 1% Amazon ML Challenge (183K+)", "Bajaj HackRx Rank 88", "Nextwave GenAI Team Lead", "IISER Bhopal: 78.22% F1 vs 76.00% paper baseline"],
+  "⚡  fun_fact"     : "I break things fast so I can build them better - every failed experiment becomes a repo 😉"
 }
 ```
 
-
 <p align="center">
   <a href="https://www.linkedin.com/in/aryan-patel-97396524b" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-FF2D2D?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>&nbsp;
-  
-  <a href="mailto:patelaryan77462@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="mailto:patel914078@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-Email%20Me-FF2D2D?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>&nbsp;
-  
   <a href="https://drive.google.com/file/d/19f70uialc6PYCukJg5cgMQhgotIv27bj/view?usp=drivesdk" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-View%20PDF-F4B400?style=for-the-badge&logo=googledrive&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Resume-View%20PDF-FF2D2D?style=for-the-badge&logo=googledrive&logoColor=white"/>
   </a>&nbsp;
-  
   <a href="https://portfolio-aryan-pateldev.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐%20Portfolio-Live%20Website-4F46E5?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/🌐%20Portfolio-Live%20Website-FF2D2D?style=for-the-badge"/>
   </a>&nbsp;
-  
   <a href="https://velocityfly.com" target="_blank">
-    <img src="https://img.shields.io/badge/🚀%20VelocityFly.com-Live%20SaaS-FF6B35?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/🚀%20VelocityFly.com-Live%20SaaS-FF2D2D?style=for-the-badge"/>
   </a>&nbsp;
-  
   <a href="https://wa.me/919140782212" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+    <img src="https://img.shields.io/badge/WhatsApp-Chat-FF2D2D?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
 </p>
 
@@ -100,7 +98,6 @@ aryan_patel = {
 <table align="center" width="100%">
 <tr>
 <td align="center" width="20%" valign="top">
-
 
 **⚙️ MLOps Pipeline**
 
@@ -137,8 +134,8 @@ Real-Time Observability
 
 **🧠 ML & Deep Learning**
 
-Scikit-learn · TensorFlow · Keras
-LSTM · ANN · NLP · XGBoost
+Scikit-learn · XGBoost
+LSTM · ANN · NLP
 Ensemble Models · Feature Eng
 EDA · Cross-Validation
 Modular Pipelines
@@ -149,8 +146,9 @@ Modular Pipelines
 **🤖 GenAI & LLMs**
 
 LangChain · LangGraph · CrewAI
-RAG Pipelines · ChromaDB
-Groq · Mistral · HuggingFace
+RAG Pipelines · ChromaDB · FAISS
+Groq · Mistral · Qwen 2.5 · Ollama
+QLoRA · Hugging Face
 Multi-Agent Systems
 Hallucination Reduction
 
@@ -162,7 +160,16 @@ Hallucination Reduction
 
 ## 💼 Experience & Work History
 
-### 🔬 AI/ML Intern  -  AI Autopilot · QNu Labs *(May 2026 – Aug 2026 · 3 Months · Remote)*
+### 🚀 AI Engineer & Founder — VelocityFly AI *(Sep 2025 – Present · 1 year and 2 months · Solo Founder)*
+> **GenAI SaaS · AI content generation + one-click publishing · [`velocityfly.com`](https://velocityfly.com)**
+
+- 🚀 Solo founder of a live GenAI SaaS — **50+ signups, 10 active users, ₹2,000 revenue**, paying user from Maldives
+- 🏅 Accepted into startup programmes by **Anthropic, Sarvam AI, MongoDB, Zendesk, Neo4j and AltaLab**
+- 🌐 One-click publishing to **YouTube, Instagram, Facebook & LinkedIn**; WhatsApp and X in active development
+
+---
+
+### 🔬 AI/ML Intern — AI Autopilot · QNu Labs *(May 2026 – Jul 2026 · 3 Months · Remote)*
 > **Quantum Cybersecurity vendor for Indian Army & Navy · Bengaluru**
 
 > ### 🥇 **1st Prize Winner · ₹75,000 · QNu Labs SparQ Internship Program 2026**
@@ -177,13 +184,27 @@ Hallucination Reduction
 
 - 🥇 **Won 1st Prize (₹75,000) in the QNu Labs SparQ Internship Program 2026, ranking 1st among all interns**
 - 🚀 **Project selected for production** by QNu Labs and awarded a **Certificate of Excellence** for the 3-month internship
-- 🤖 Building AI Autopilot for live **QKDN** deployed with **Indian Army & Navy** across 3+ active network nodes  -  LLM copilot agent reducing manual provisioning by ~60% via LangChain + Ollama
+- 🤖 Building AI Autopilot for live **QKDN** deployed with **Indian Army & Navy** — LLM copilot over **84+ APIs**, latency **60s → 3s**, reducing manual provisioning by ~60% via LangChain + Ollama
+- 📊 Qwen 2.5 7B + Qdrant RAG with **cosine similarity** retrieval, entity extraction and hallucination-guarded actions
 - 📊 IsolationForest anomaly detection on QBER/SKR quantum key distribution network streams with automated alerting
 - 📄 Automated PDF reporting pipeline with FastAPI + React dashboard for real-time network analytics
 
 ---
 
-### 🗺️ Project Intern  -  Geospatial AI for NHAI · IIIT Nagpur *(Mar 2026 – May 2026 · Remote)*
+### 🔭 AI Research Intern — Financial NLP (FinLLM) · IISER Bhopal *(Jun 2026 – Jul 2026 · 2 Months · On-site)*
+> **Dept. of Data Science**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![QLoRA](https://img.shields.io/badge/QLoRA-FF2D2D?style=flat-square)
+![Mistral](https://img.shields.io/badge/Mistral--7B-FF7000?style=flat-square)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+- 📈 Fine-tuned **Mistral-7B-Instruct-v0.3 with QLoRA** on FinArg ECC AUC — **78.22% macro-F1, beating the published paper baseline of 76.00%**
+- 📊 Benchmarked **Llama-3-8B-Instruct (76.64%)** and **RoBERTa-base (75.38%)**; fixed a retrieval-pool leakage bug in few-shot in-context learning
+
+---
+
+### 🗺️ Project Intern — Geospatial AI for NHAI · IIIT Nagpur *(Mar 2026 – May 2026 · 3 Months · Remote)*
 > **Under Dr. Neha Kasture**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -191,53 +212,43 @@ Hallucination Reduction
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Folium](https://img.shields.io/badge/Folium-77B829?style=flat-square)
 
-- 🛣️ Developed automated geospatial road-marking system for **NHAI**  -  KML pipeline with road curvature detection and geodesic heading computation for polygon creation on curved roads
+- 🛣️ Developed automated geospatial road-marking system for **NHAI** — KML pipeline with road curvature detection and geodesic heading computation for polygon creation on curved roads, latency **~6s → 3s**
 - 🌐 Built production-ready Streamlit web app with map visualization and automated KML/Excel reporting delivered to **PWD/NHAI** government clients
 
----
-
-### 🔭 AI Research Intern · IISER Bhopal  -  Dept of Data Science *(2 months · Remote)*
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![ML Research](https://img.shields.io/badge/ML%20Research-blueviolet?style=flat-square)
-
-- AI/ML research direction, data science methodology & experimentation under faculty guidance
-- Contributed to academic ML research with experimentation and analysis pipelines
+> **Total: 7 months internship experience + 1 year and 2 months building VelocityFly AI**
 
 ---
 
-## 🚀 FEATURED: VelocityFly AI  -  Multi-Platform Content & Affiliate SaaS
+## 🚀 FEATURED: VelocityFly AI — Multi-Platform Content & Affiliate SaaS
 
-> **India's first AI content automation + affiliate monetization platform  -  live across 4 social platforms**
-> [`velocityfly.com`](https://velocityfly.com) · *Solo Founder · Sep 2025 – Present*
+> **India's first AI content automation + affiliate monetization platform — live across 4 social platforms**
+> [`velocityfly.com`](https://velocityfly.com) · *Solo Founder · Sep 2025 – Present · 1 year and 2 months*
 
 <table width="100%">
 <tr>
-<td align="center" width="16%"><b>600+</b><br/><sub>Posts Auto-Published</sub></td>
-<td align="center" width="16%"><b>140+</b><br/><sub>Affiliate Clicks · 0 Ads</sub></td>
 <td align="center" width="16%"><b>50+</b><br/><sub>Signups</sub></td>
-<td align="center" width="16%"><b>10+</b><br/><sub>Live Users</sub></td>
-<td align="center" width="16%"><b>1 Paying</b><br/><sub>Customer · Maldives 🇲🇻 · ₹299</sub></td>
+<td align="center" width="16%"><b>10</b><br/><sub>Active Users</sub></td>
+<td align="center" width="16%"><b>₹2,000</b><br/><sub>Total Revenue</sub></td>
+<td align="center" width="16%"><b>6</b><br/><sub>Startup Programmes</sub></td>
 <td align="center" width="16%"><b>70K+</b><br/><sub>Organic Views</sub></td>
+<td align="center" width="16%"><b>600+</b><br/><sub>Posts Auto-Published</sub></td>
 </tr>
 </table>
 
-> 💰 **Paid user from the Maldives** on the Pro plan (**₹299**)  -  real revenue, validated through the deployed SaaS, integrated social media APIs, and affiliate workflows.
+> 💰 **Paying user from the Maldives** — real revenue, validated through the deployed SaaS, integrated social media APIs, and affiliate workflows. **140+ affiliate clicks, 0 paid ads.**
 
 ### 🏅 Accepted into Multiple Startup Programs
 
 | Program | Recognition |
 |---|---|
 | ![Anthropic](https://img.shields.io/badge/Claude%20for%20Startups-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white) | Selected into Anthropic's startup program |
-| ![Sarvam AI](https://img.shields.io/badge/Sarvam%20AI-Startup%20Program-FF6B35?style=for-the-badge) | Accepted into Sarvam AI's startup program |
-| ![MongoDB](https://img.shields.io/badge/MongoDB%20for%20Startups-47A248?style=for-the-badge&logo=mongodb&logoColor=white) | Accelerator partner  -  credits & support |
-| ![Zendesk](https://img.shields.io/badge/Zendesk%20Startup%20Program-03363D?style=for-the-badge&logo=zendesk&logoColor=white) | Approved  -  6 months free Zendesk |
+| ![Sarvam AI](https://img.shields.io/badge/Sarvam%20AI-Startup%20Program-FF2D2D?style=for-the-badge) | Accepted into Sarvam AI's startup program |
+| ![MongoDB](https://img.shields.io/badge/MongoDB%20for%20Startups-47A248?style=for-the-badge&logo=mongodb&logoColor=white) | Accelerator partner — credits & support |
+| ![Zendesk](https://img.shields.io/badge/Zendesk%20Startup%20Program-03363D?style=for-the-badge&logo=zendesk&logoColor=white) | Approved — 6 months free Zendesk |
 | ![Neo4j](https://img.shields.io/badge/Neo4j%20for%20Startups-018BFF?style=for-the-badge&logo=neo4j&logoColor=white) | Accepted into Neo4j's startup program |
-| ![AltaLab](https://img.shields.io/badge/AltaLab-by%20AltaIR%20Capital-1E3A8A?style=for-the-badge) | Accepted into AltaLab by AltaIR Capital |
-| ![OpenAI](https://img.shields.io/badge/OpenAI%20Startup%20Community-000000?style=for-the-badge&logo=openai&logoColor=white) | Welcomed into OpenAI's startup community |
+| ![AltaLab](https://img.shields.io/badge/AltaLab-by%20AltaIR%20Capital-FF2D2D?style=for-the-badge) | Accepted into AltaLab by AltaIR Capital |
 
 **🚀 Post Once. Publish Everywhere. Earn Forever.**
-
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -249,7 +260,7 @@ Hallucination Reduction
 ![LinkedIn API](https://img.shields.io/badge/LinkedIn%20API-0A66C2?style=flat-square&logo=linkedin&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 
-**🌐 Platform Status  -  4 Live, 2 In Development:**
+**🌐 Platform Status — 4 Live, 2 In Development:**
 
 | Platform | Status | What's Live |
 |----------|--------|--------------|
@@ -261,7 +272,6 @@ Hallucination Reduction
 | ✕ Twitter / X | 🟡 **In Development** | Thread automation with embedded affiliate links, cross-post repurposing |
 
 **🔑 Core Capabilities:**
-
 
 | Capability | What It Does |
 |---|---|
@@ -276,9 +286,11 @@ Hallucination Reduction
 
 | Plan | Price | What's Included |
 |------|-------|-------------------|
-| **Starter** | ₹99/mo | LinkedIn · 50 posts/mo |
-| **Creator** | ₹199/mo | Instagram + Facebook · 150 posts/mo |
-| **Pro** | ₹299/mo | All 4 live platforms · 400 posts/mo |
+| **Single platform** | **₹199/mo · $2.99** | 1 platform |
+| **2 platforms** | **₹399/mo · $4.99** | Any 2 platforms |
+| **All 4 platforms** | **₹699/mo · $7.99** | YouTube + Instagram + Facebook + LinkedIn |
+
+> Annual = 10× monthly (2 months free).
 
 **🎬 Demo Videos & Live Channels:**
 
@@ -287,19 +299,18 @@ Hallucination Reduction
 | [▶ Full Platform Demo](https://www.youtube.com/watch?v=4ekTDazr1xg) | Complete walkthrough of the platform |
 | [▶ Affiliate Video Demo](https://youtube.com/shorts/gWOB0PWRI2A) | Auto-generated affiliate YouTube Short |
 | [▶ Image-to-Video Demo](https://youtube.com/shorts/oaIXvEHIUXE) | Slideshow auto-creation pipeline |
-| [📺 Channel 1  -  AI Testing](https://www.youtube.com/@IIIT_Testing/shorts) | Live automated test channel |
-| [📺 Channel 2  -  Luxury Facts](https://www.youtube.com/@RandomLuxuryFacts/posts) | Live affiliate content channel |
-| [🔗 Try the Affiliate Link (velocityfly-21)](https://www.amazon.in/s?k=headphones&tag=velocityfly-21) | Live Amazon Associates tag  -  click through to see it in action |
+| [📺 Channel 1 — AI Testing](https://www.youtube.com/@IIIT_Testing/shorts) | Live automated test channel |
+| [📺 Channel 2 — Luxury Facts](https://www.youtube.com/@RandomLuxuryFacts/posts) | Live affiliate content channel |
+| [🔗 Try the Affiliate Link (velocityfly-21)](https://www.amazon.in/s?k=headphones&tag=velocityfly-21) | Live Amazon Associates tag — click through to see it in action |
 | [🌐 Live Platform](https://velocityfly.com) | Try the platform live |
 
 **Two Complete User Flows:**
-
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-**🎥 User Type 1  -  Has a Video**
+**🎥 User Type 1 — Has a Video**
 1. Upload existing video to VelocityFly
 2. AI generates title, description, hashtags, thumbnail
 3. Select Amazon or Flipkart + product category
@@ -310,13 +321,13 @@ Hallucination Reduction
 </td>
 <td width="50%" valign="top">
 
-**🚀 User Type 2  -  No Video Yet**
+**🚀 User Type 2 — No Video Yet**
 1. Enter product category (earbuds, laptop, skincare…)
 2. Select Amazon / Flipkart + price filter
 3. App fetches product images, title, price via API
 4. Auto-creates promo slideshow / story with price overlays
 5. Embeds affiliate URL from stored ID across every platform
-6. Scheduler auto-publishes on a recurring cadence  -  fully hands-free
+6. Scheduler auto-publishes on a recurring cadence — fully hands-free
 
 </td>
 </tr>
@@ -324,18 +335,41 @@ Hallucination Reduction
 
 **🔑 Additional Features:**
 - 🤖 AI comment auto-reply · Live thumbnail updater
-- 🗣️ Multi-language TTS  -  Hindi, Hinglish, Tamil, Telugu, Bengali
+- 🗣️ Multi-language TTS — Hindi, Hinglish, Tamil, Telugu, Bengali
 - 📊 Analytics dashboard: last 28 days views, likes, subscribers, per-post performance across all live platforms
 - 🖼️ AI thumbnail studio (3 styles/video) · Image-to-video pipeline
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/aryan-Patel-web/Velocityfly.com)
-[![Live](https://img.shields.io/badge/🌐%20Live%20Platform-velocityfly.com-FF6B35?style=for-the-badge)](https://velocityfly.com)
+[![Live](https://img.shields.io/badge/🌐%20Live%20Platform-velocityfly.com-FF2D2D?style=for-the-badge)](https://velocityfly.com)
+
+---
+
+## 🤖 Featured Agentic AI Projects
+
+### 🏦 BFSI Lead Intelligence Agent — 14+ Node LangGraph
+
+> *Production-ready agentic AI platform for BFSI lead intelligence, autonomous company research, lead qualification, and personalized sales outreach.*
+
+- 🧩 **14+ node LangGraph StateGraph** with conditional routing — qualified vs not qualified, loop until done
+- 📊 **RAG-grounded scoring** over past case studies in ChromaDB; Pydantic-validated structured extraction
+- 🔗 Multi-CRM: **HubSpot, Airtable, Google Sheets** — auto-generates reports, emails and call-prep scripts, writes back to CRM
+- 🛠️ LangChain · LangGraph · FastAPI · ChromaDB · Gemini · Pydantic
+
+[![GitHub](https://img.shields.io/badge/📂%20View%20Repository-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/aryan-Patel-web/bfsi-lead-intelligence-agent)
+
+### ⚛️ QKDN AI Autopilot — QNu Labs
+
+> *Agentic copilot for quantum key distribution networks — natural language to live API actions.*
+
+- 🤖 **84+ APIs** orchestrated; latency **60s → 3s**
+- 🧠 Qwen 2.5 7B via Ollama + Qdrant RAG, **cosine similarity** retrieval — entity extraction, slot-filling, hallucination-guarded actions
+- 🥇 **1st Prize ₹75,000 SparQ 2026, ranked 1st among all interns** · Project selected for production
 
 ---
 
 ## ⚙️ MLOps Projects
 
-### 🏆 Project #1  -  MLOps Vehicle Insurance End-to-End Pipeline
+### 🏆 Project #1 — MLOps Vehicle Insurance End-to-End Pipeline
 
 > *Raw data in MongoDB → 6-stage ML pipeline → S3 model registry → Docker → ECR → EC2 → Live API*
 
@@ -343,7 +377,6 @@ Hallucination Reduction
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS%20S3%20|%20EC2%20|%20ECR-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![LIVE](https://img.shields.io/badge/🟢%20LIVE-Deployed-brightgreen?style=flat-square)
@@ -364,7 +397,7 @@ MongoDB Atlas ──► ETL ──► Data Validation ──► Feature Engineer
 | Deployment | **AWS EC2 · Live** |
 
 - 📦 6-stage modular pipeline with typed `ConfigEntity` + `ArtifactEntity` contracts
-- 🔒 Model promotion gate  -  only promotes if new model beats S3 baseline by **>0.02**
+- 🔒 Model promotion gate — only promotes if new model beats S3 baseline by **>0.02**
 - 🔄 Zero-touch CI/CD: Git push → Docker → ECR → EC2 → Live, automated
 - 🛠️ Custom logger & exception handler with file + line-level tracebacks
 
@@ -373,7 +406,7 @@ MongoDB Atlas ──► ETL ──► Data Validation ──► Feature Engineer
 
 ---
 
-### 🔥 Project #2  -  Production Sentiment Analysis · Full MLOps Capstone
+### 🔥 Project #2 — Production Sentiment Analysis · Full MLOps Capstone
 
 > *NLP text data → DVC → MLflow → pytest CI → Docker → ECR → AWS EKS → Prometheus + Grafana*
 
@@ -385,7 +418,6 @@ MongoDB Atlas ──► ETL ──► Data Validation ──► Feature Engineer
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ```
@@ -403,11 +435,11 @@ RAW TEXT DATA ──► DVC Pipeline (dvc repro) ──► MLflow: params / metr
 | Data Versioning | **DVC + AWS S3** | Full pipeline reproducibility with `dvc repro` |
 | Experiment Tracking | **MLflow + DagsHub** | All runs, params, metrics logged & compared |
 | Model Registry | **MLflow Registry** | None → Staging → Production lifecycle |
-| CI Quality Gate | **pytest** | Unit tests before every build  -  broken code never ships |
+| CI Quality Gate | **pytest** | Unit tests before every build — broken code never ships |
 | Orchestration | **AWS EKS + kubectl** | Rolling deploys, health checks, managed nodes |
 | Metrics | **Prometheus (EC2)** | Scrapes Flask `/metrics` every 15s: req count, latency, errors |
 | Dashboards | **Grafana (EC2)** | Real-time visual dashboards with custom alerts |
-| Infra as Code | **CloudFormation via eksctl** | EKS + nodegroups as stacks  -  `eksctl delete` cleans everything |
+| Infra as Code | **CloudFormation via eksctl** | EKS + nodegroups as stacks — `eksctl delete` cleans everything |
 
 [![GitHub](https://img.shields.io/badge/📂%20View%20Repository-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/aryan-Patel-web/production-sentiment-analysis-end-to-end-mlops)
 
@@ -417,14 +449,15 @@ RAW TEXT DATA ──► DVC Pipeline (dvc repro) ──► MLflow: params / metr
 
 | | Achievement | Detail |
 |---|---|---|
-| 🥇 | **1st Prize ₹75,000  -  QNu Labs SparQ Internship Program 2026** | Ranked **#1 among all interns** · Project **selected for production** · Certificate of Excellence |
-| 🏆 | **Amazon ML Challenge 2025  -  Top 1%** | Top 1% among **183,000+** participants · Multimodal ML product attribute extraction |
-| 🥇 | **Bajaj HackRx 2025  -  Rank 88** | National GenAI Hackathon · Production RAG system · Score: 694 |
-| ⚡ | **Nextwave GenAI Hackathon  -  Team Lead** | 48-hour GenAI Hackathon, Noida · Built FloatChat AI over 50TB+ ARGO datasets |
-| 💻 | **1,650+ GitHub Commits** | Sustained engineering across ML, MLOps, Full-Stack, GenAI over 12 months |
-| 🚀 | **Solo Founder  -  VelocityFly AI** | 70K+ views · 600+ auto-published posts · 140+ affiliate clicks · 1 paying customer (Maldives, ₹299) · 0 paid ads · live on 4 platforms · accepted into multiple startup programs |
-| 🔬 | **2 Research & AI Internships** | QNu Labs (Indian Army/Navy QKDN) · IIIT Nagpur (Geospatial AI for NHAI) |
-| 📐 | **SINE IIT Bombay Incubation** | Active application  -  SINE/INCU/2026/06/00044 |
+| 🥇 | **1st Prize ₹75,000 — QNu Labs SparQ Internship Program 2026** | Ranked **#1 among all interns** · Project **selected for production** · Certificate of Excellence |
+| 📈 | **IISER Bhopal — Beat the paper** | **78.22% macro-F1 vs 76.00%** published baseline · Mistral-7B + QLoRA on FinArg ECC AUC |
+| 🏆 | **Amazon ML Challenge 2025 — Top 1%** | Top 1% among **183,000+** participants · Multimodal ML product attribute extraction |
+| 🥇 | **Bajaj HackRx 2025 — Rank 88** | National GenAI Hackathon · Production RAG system · Score: 694 |
+| ⚡ | **Nextwave GenAI Hackathon — Team Lead** | 48-hour GenAI Hackathon, Noida · Built FloatChat AI over 50TB+ ARGO datasets |
+| 💻 | **2,500+ GitHub Commits** | Sustained engineering across ML, MLOps, Full-Stack, GenAI over the last 2 years |
+| 🚀 | **Solo Founder — VelocityFly AI** | 50+ signups · 10 active users · ₹2,000 revenue · 6 startup programmes · 70K+ organic views · 600+ auto-published posts · 140+ affiliate clicks · 0 paid ads · live on 4 platforms |
+| 🔬 | **3 Research & AI Internships** | QNu Labs (Indian Army/Navy QKDN) · IISER Bhopal (FinLLM) · IIIT Nagpur (Geospatial AI for NHAI) |
+| 📐 | **SINE IIT Bombay Incubation** | Active application — SINE/INCU/2026/06/00044 |
 
 ---
 
@@ -436,7 +469,6 @@ RAW TEXT DATA ──► DVC Pipeline (dvc repro) ──► MLflow: params / metr
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/DagsHub-FF6D00?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
   <img src="https://img.shields.io/badge/Cookiecutter%20DS-D4AA00?style=for-the-badge"/>
 </p>
@@ -464,8 +496,6 @@ RAW TEXT DATA ──► DVC Pipeline (dvc repro) ──► MLflow: params / metr
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
   <img src="https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/LightGBM-01A9DB?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
@@ -479,9 +509,12 @@ RAW TEXT DATA ──► DVC Pipeline (dvc repro) ──► MLflow: params / metr
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/CrewAI-7B2FBE?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/FAISS-FF2D2D?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Mistral-FF7000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Qwen%202.5-FF2D2D?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/QLoRA-FF2D2D?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
   <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/RAG%20Pipelines-22C55E?style=for-the-badge"/>
@@ -538,7 +571,7 @@ RAW TEXT DATA ──► DVC Pipeline (dvc repro) ──► MLflow: params / metr
 🏫 Udemy
 🔖 `UC-1c29da31-bec9-4bb6-9b42-9a8fa2275edb`
 
-[![View Certificate](https://img.shields.io/badge/View%20Certificate-A435F0?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com/certificate/UC-1c29da31-bec9-4bb6-9b42-9a8fa2275edb/)
+[![View Certificate](https://img.shields.io/badge/View%20Certificate-FF2D2D?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com/certificate/UC-1c29da31-bec9-4bb6-9b42-9a8fa2275edb/)
 
 </td>
 <td align="center" width="25%" valign="top">
@@ -549,7 +582,7 @@ RAW TEXT DATA ──► DVC Pipeline (dvc repro) ──► MLflow: params / metr
 🏫 Udemy
 🔖 `UC-444c073c-100e-4638-afd5-27743417fdda`
 
-[![View Certificate](https://img.shields.io/badge/View%20Certificate-A435F0?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com/certificate/UC-444c073c-100e-4638-afd5-27743417fdda/)
+[![View Certificate](https://img.shields.io/badge/View%20Certificate-FF2D2D?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com/certificate/UC-444c073c-100e-4638-afd5-27743417fdda/)
 
 </td>
 <td align="center" width="25%" valign="top">
@@ -560,7 +593,7 @@ RAW TEXT DATA ──► DVC Pipeline (dvc repro) ──► MLflow: params / metr
 🏫 IBM CognitiveClass
 🔖 `IBM-DA-PYTHON-2024`
 
-[![View Certificate](https://img.shields.io/badge/View%20Certificate-054ADA?style=for-the-badge&logo=ibm&logoColor=white)](https://courses.cognitiveclass.ai/)
+[![View Certificate](https://img.shields.io/badge/View%20Certificate-FF2D2D?style=for-the-badge&logo=ibm&logoColor=white)](https://courses.cognitiveclass.ai/)
 
 </td>
 </tr>
@@ -570,21 +603,21 @@ RAW TEXT DATA ──► DVC Pipeline (dvc repro) ──► MLflow: params / metr
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aryan-patel-97396524b" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-FF2D2D?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>&nbsp;
-  <a href="mailto:patelaryan77462@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="mailto:patel914078@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-Send%20an%20Email-FF2D2D?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>&nbsp;
   <a href="https://velocityfly.com" target="_blank">
-    <img src="https://img.shields.io/badge/🚀%20VelocityFly.com-Live%20Platform-FF6B35?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/🚀%20VelocityFly.com-Live%20Platform-FF2D2D?style=for-the-badge"/>
   </a>
 </p>
 <p align="center">
   <a href="https://drive.google.com/file/d/19f70uialc6PYCukJg5cgMQhgotIv27bj/view?usp=drivesdk" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-Download%20PDF-F4B400?style=for-the-badge&logo=googledrive&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Resume-Download%20PDF-FF2D2D?style=for-the-badge&logo=googledrive&logoColor=white"/>
   </a>&nbsp;
   <a href="https://wa.me/919140782212" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Message%20Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+    <img src="https://img.shields.io/badge/WhatsApp-Message%20Now-FF2D2D?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
 </p>
 
@@ -616,9 +649,11 @@ RAW TEXT DATA ──► DVC Pipeline (dvc repro) ──► MLflow: params / metr
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
 
+**AI Engineer & Founder, VelocityFly AI · AI and Full-Stack Engineer**
+
 **Open to full-time roles · freelance collabs · interesting AI/ML problems**
 
-⭐ *Star any repo you found useful  -  it genuinely means a lot!* ⭐
+⭐ *Star any repo you found useful — it genuinely means a lot!* ⭐
 
 </div>
 
